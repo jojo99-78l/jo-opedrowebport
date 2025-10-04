@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio Gamer</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Press Start 2P', cursive;
+        }
+
+        body {
+            color: #fff;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: flex-start;
+            background: linear-gradient(135deg, #ff0080, #7928ca, #2afadf);
+            background-size: 600% 600%;
+            animation: gradientMove 12s ease infinite;
+        }
+
+        @keyframes gradientMove {
+            0% {background-position: 0% 50%;}
+            50% {background-position: 100% 50%;}
+            100% {background-position: 0% 50%;}
+        }
+
+        header {
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 2rem;
+            padding: 2rem;
+            background: rgba(0, 0, 0, 0.6);
+            border-bottom: 3px solid #00ffcc;
+            box-shadow: 0 0 15px #00ffcc;
+            flex-wrap: wrap;
+        }
+
+        header img {
+            width: 130px;
+            height: 130px;
+            object-fit: cover;
+            border-radius: 20px;
+            border: 3px solid #00ffcc;
+            box-shadow: 0 0 15px #00ffcc;
+        }
+
+        header div {
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2rem;
+            color: #00ffcc;
+        }
+
+        header p {
+            margin-top: 1rem;
+            font-size: 1rem;
+            color: #f0f0f0;
+        }
+
+        section {
+            width: 80%;
+            max-width: 1000px;
+            margin: 2rem auto;
+            padding: 2rem;
+            background: rgba(0, 0, 0, 0.7);
+            border-radius: 20px;
+            box-shadow: 0 0 20px #ff00ff;
+        }
+
+        section h2 {
+            color: #ff00ff;
+            margin-bottom: 1rem;
+            text-align: center;
+        }
+
+        .projetos {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.05);
+            border: 2px solid #00ffcc;
+            border-radius: 15px;
+            padding: 1rem;
+            text-align: center;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .card:hover {
+            transform: scale(1.1);
+            box-shadow: 0 0 25px #00ffcc;
+        }
+
+        .card h3 {
+            color: #00ffcc;
+            margin-bottom: 0.5rem;
+        }
+
+        .contatos {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+
+        .contatos a {
+            color: #00ffcc;
+            text-decoration: none;
+            border: 2px solid #00ffcc;
+            padding: 0.5rem 1rem;
+            border-radius: 10px;
+            transition: all 0.3s ease;
+        }
+
+        .contatos a:hover {
+            background: #00ffcc;
+            color: #000;
+            box-shadow: 0 0 15px #00ffcc;
+        }
+
+        footer {
+            margin-top: auto;
+            width: 100%;
+            padding: 1rem;
+            text-align: center;
+            background: rgba(0, 0, 0, 0.6);
+            border-top: 3px solid #ff00ff;
+            box-shadow: 0 0 15px #ff00ff;
+            font-size: 0.8rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <img src="fotoprincipal.jpg" alt="Minha Foto">
+        <div>
+            <h1>🚀 Meu Portfólio  🚀</h1>
+            <p>Cursou Análise e Desenvolvimento de Sistemas | Atualmente cursando Superior em Gestão de Tecnologia da Informação</p>
+        </div>
+    </header>
+
+    <section>
+        <h2>🕹️ Sobre Mim</h2>
+        <p>Sou apaixonado por tecnologia, sempre buscando aprender e evoluir. Tenho experiência em ADS e estou cursando Gestão da TI para ampliar minha visão estratégica. Estou construindo minha carreira com dedicação e muito código!</p>
+    </section>
+
+    <section>
+        <h2>💻 Projetos & Tecnologias</h2>
+        <div class="projetos">
+            <div class="card">
+                <h3>🐍 Python</h3>
+                <p>Explorando automações, lógica e back-end.</p>
+            </div>
+            <div class="card">
+                <h3>⚡ JavaScript</h3>
+                <p>Praticando interatividade e dinamismo para web.</p>
+            </div>
+            <div class="card">
+                <h3>🐧 Linux</h3>
+                <p>Conhecimento em terminal, servidores e administração.</p>
+            </div>
+            <div class="card">
+                <h3>🌐 HTML & CSS</h3>
+                <p>Desenvolvendo sites responsivos e estilizados.</p>
+            </div>
+            <div class="card">
+                <h3>🔗 Git & GitHub</h3>
+                <p>Controle de versão e colaboração em projetos.</p>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2>📞 Contatos</h2>
+        <div class="contatos">
+            <a href="https://www.linkedin.com/in/joao-brandao03" target="_blank">🔗 LinkedIn</a>
+            <a href="https://github.com/jojo99-78l" target="_blank">🐙 GitHub</a>
+            <a href="mailto:brandaojp94@gmail.com">📧 E-mail</a>
+            <a href="https://wa.me/5551995953694" target="_blank">💬 WhatsApp</a>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2025 | Criado com 💜 e código</p>
+    </footer>
+</body>
+</html>
